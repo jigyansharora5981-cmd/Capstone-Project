@@ -1,6 +1,6 @@
 # Unikit - E-commerce Store UI
 
-**Web Dev I Capstone Project - Capstone (Responsive Website Project)**
+**Web Dev I Capstone Project - Project (Responsive Website Project)**
 **Student:** Jigyansh Arora (BCA 1st Year, AI & Data Science), K.R. Mangalam University
 
 ## Theme
